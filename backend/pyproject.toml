@@ -6,6 +6,7 @@ description = "AI-powered intelligent agricultural assistant"
 
 requires-python = ">=3.12,<3.14"
 dependencies = [
+    "fastapi[standard]>=0.165.0",
     "langchain>=1.5.2",
 ]
 
